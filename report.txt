@@ -1,0 +1,108 @@
+
+=====================================================
+EMPLOYEE DATA ANALYSIS REPORT 
+   EMPLOYEE DATA ANALYSIS REPORT
+   Genrated by: Olabamiji Nicholas Ifedayo
+=======================================================
+
+DATASET OVERVIEW
+-----------------
+Total employees: 200
+Total columns: 11
+Data Status: Cleaned and verified!
+
+CLEANING SUMMARY
+----------------
+- Standardised all column names to lowercase
+- Fixed 7 ALL CAPS employee names to Title Case
+- Removed leading whitespace from 8 location entries
+- Filled 7 missing age values with median
+- Filled 6 missing salary values with median
+- Filled 13 missing performance ratings with median
+- Removed 4 duplicate rows
+
+
+HEADCOUNT PER DEPARTMENT
+------------------------
+HEADCOUNT BY DEPARTMENT
+------------------------
+department
+Operations    38
+Sales         35
+HR            29
+IT            28
+Finance       25
+Marketing     24
+Admin         21
+
+AVERAGE SALARY BY DEPARTMENT (₦)
+----------------------------------
+department
+Operations    385013.0
+Admin         382460.0
+Finance       382148.0
+Marketing     358285.0
+IT            356061.0
+Sales         334702.0
+HR            321708.0
+
+AVERAGE PERFORMANCE RATING BY DEPARTMENT
+------------------------------------------
+department
+Admin         3.35
+IT            3.25
+Marketing     3.22
+Operations    3.17
+Sales         2.91
+HR            2.86
+Finance       2.82
+
+EMPLOYEE STATUS BREAKDOWN
+--------------------------
+status
+Active        125
+Resigned       43
+Terminated     32
+
+TOP 5 HIGHEST PAID EMPLOYEES
+------------------------------
+              name  department                  role    salary
+45   Yusuf Ibrahim       Admin          Receptionist  594069.0
+193   Seun Adeyemi       Sales  Sales Representative  590820.0
+55    Bola Fashola  Operations  Supply Chain Analyst  590209.0
+2     Olu Suleiman          IT          Data Analyst  590192.0
+97    Dayo Fashola     Finance     Financial Analyst  586602.0
+
+KEY INSIGHTS
+-------------
+1. Operations is the largest department (38 employees)
+   and also the highest paying (avg ₦385,013)
+
+2. Admin has the highest average performance rating
+   (3.35 out of 5.0)
+
+3. Finance has the lowest performance rating
+   (2.82 out of 5.0)
+   despite being the third highest paying department
+
+4. 125 employees (62.5%) are currently active
+   43 employees (21.5%) have resigned
+   32 employees (16.0%) were terminated
+   Total attrition rate: 37.5%
+
+5. Highest paid employee is a Receptionist (flag for HR review)
+   Yusuf Ibrahim — ₦594,069
+
+RECOMMENDATIONS
+----------------
+1. Investigate HR and Finance underperformance relative to pay
+2. Review Receptionist salary anomaly flagged in top 5 earners
+3. Address 37.5% attrition rate — exit interview data recommended
+4. Consider performance improvement plans for Sales and HR departments
+
+
+================================================
+   END OF REPORT
+================================================
+
+

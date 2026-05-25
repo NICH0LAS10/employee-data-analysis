@@ -1,0 +1,205 @@
+EmployeeID,Name,gender,age,Department,Role,Location,YearsAtCompany,salary,PerformanceRating,Status
+EMP001,CHIDI ADELEKE,Male,36.0,Sales,Sales Representative,Abuja,4,466123.0,1.4,Terminated
+EMP002,Musa Eze,Male,39.0,IT,Network Engineer,Kano,0,477833.0,4.2,Resigned
+EMP003,Olu Suleiman,Female,51.0,IT,Data Analyst,Lagos,3,590192.0,4.7,Active
+EMP004,Amaka Okeke,Male,27.0,Sales,Sales Manager,Port Harcourt,7,534286.0,1.4,Active
+EMP005,Fatima Okonkwo,Male,32.0,Sales,Account Executive,Abuja,14,278943.0,,Terminated
+EMP006,Ifeanyi Nwachukwu,Female,42.0,Admin,Office Manager,Abuja,6,423638.0,3.0,Resigned
+EMP007,Olu Ibrahim,Female,53.0,Marketing,Marketing Manager,Ibadan,2,476247.0,1.2,Active
+EMP008,ADAEZE NWACHUKWU,Female,29.0,Operations,Supply Chain Analyst,Lagos,8,482967.0,3.6,Active
+EMP009,Adaeze Olawale,Male,54.0,Operations,Operations Manager,Port Harcourt,6,160131.0,,Active
+EMP010,Olu Olawale,Male,25.0,IT,Data Analyst,Abuja,7,540329.0,3.3,Active
+EMP011,Musa Bello,Female,49.0,Finance,Financial Analyst,Ibadan,6,567018.0,3.2,Active
+EMP012,Aisha Ibrahim,Male,23.0,Marketing,Marketing Manager,Port Harcourt,7,388512.0,,Active
+EMP013,Seun Okeke,Male,30.0,Operations,Logistics Coordinator,Abuja,15,207400.0,4.1,Resigned
+EMP014,Ngozi Okafor,Male,28.0,Sales,Sales Representative,Port Harcourt,7,180448.0,1.8,Resigned
+EMP015,Amaka Okeke,Male,27.0,Admin,Receptionist,Lagos,7,167194.0,2.6,Resigned
+EMP016,Bola Eze,Female,53.0,HR,Training Coordinator,Ibadan,4,179561.0,,Active
+EMP017,Amaka Okonkwo,Male,26.0,Operations,Operations Manager,Abuja,2,434005.0,4.4,Resigned
+EMP018,Seun Ibrahim,Female,37.0,Marketing,SEO Specialist,Port Harcourt,8,287505.0,,Active
+EMP019,Tunde Okonkwo,Male,38.0,Operations,Operations Manager,Ibadan,4,569296.0,2.4,Active
+EMP020,Musa Nwachukwu,Male,30.0,Operations,Supply Chain Analyst,Lagos,8,140517.0,4.6,Terminated
+EMP021,Adaeze Fashola,Female,27.0,Admin,Administrative Assistant,Lagos,13,514817.0,2.1,Active
+EMP022,Musa Okafor,Female,31.0,Sales,Sales Manager,Lagos,1,517568.0,2.5,Terminated
+EMP023,Olu Ibrahim,Male,28.0,Admin,Receptionist,Abuja,11,489005.0,3.2,Resigned
+EMP024,Zainab Okafor,Male,,Admin,Office Manager,Port Harcourt,7,219883.0,1.6,Active
+EMP025,Aisha Ibrahim,Female,47.0,HR,HR Manager,Abuja,10,226068.0,4.5,Active
+EMP026,Seun Bello,Male,24.0,IT,IT Support,Port Harcourt,3,392775.0,2.7,Active
+EMP027,Chidi Okonkwo,Female,45.0,IT,IT Support,Abuja,13,116686.0,4.8,Active
+EMP028,Kemi Eze,Female,30.0,Sales,Account Executive,Port Harcourt,6,300434.0,3.7,Resigned
+EMP029,Bola Ibrahim,Female,42.0,IT,Data Analyst,Ibadan,14,311623.0,2.8,Active
+EMP030,Tunde Chukwu,Female,36.0,HR,HR Manager,Port Harcourt,6,157255.0,1.1,Active
+EMP031,Ifeanyi Fashola,Male,31.0,Operations,Logistics Coordinator,Abuja,0,548010.0,4.0,Active
+EMP032,Ngozi Fashola,Male,55.0,Operations,Operations Manager,Kano,10,578094.0,4.0,Resigned
+EMP033,Dayo Nwachukwu,Female,55.0,Finance,Accountant,Port Harcourt,15,408596.0,2.0,Resigned
+EMP034,Aisha Eze,Male,35.0,Finance,Auditor,Abuja,2,297510.0,2.6,Terminated
+EMP035,Ifeanyi Fashola,Male,41.0,Sales,Sales Manager,Port Harcourt,12,527452.0,4.6,Resigned
+EMP036,Chisom Okafor,Female,47.0,HR,Recruiter,Port Harcourt,5,520667.0,2.9,Active
+EMP037,Emeka Chukwu,Female,25.0,IT,Data Analyst,Abuja,8,278759.0,2.3,Resigned
+EMP038,Chisom Okafor,Male,25.0,HR,Training Coordinator,Ibadan,11,197556.0,,Active
+EMP039,Ngozi Suleiman,Female,38.0,Finance,Accountant,Kano,11,167969.0,3.4,Active
+EMP040,Ifeanyi Adeleke,Female,37.0,Operations,Operations Manager,Lagos,3,445529.0,,Terminated
+EMP041,Tunde Okonkwo,Female,22.0,Sales,Account Executive,Port Harcourt,13,511138.0,3.0,Resigned
+EMP042,Musa Usman,Female,49.0,Sales,Sales Representative,Kano,8,248980.0,4.4,Active
+EMP043,Chisom Chukwu,Male,53.0,HR,Recruiter,Abuja,6,266030.0,4.2,Active
+EMP044,Aisha Adeleke,Male,37.0,Finance,Financial Analyst,Kano,15,418639.0,3.8,Resigned
+EMP045,Chisom Okonkwo,Female,49.0,Operations,Supply Chain Analyst,Port Harcourt,10,264450.0,3.8,Active
+EMP046,Yusuf Ibrahim,Male,39.0,Admin,Receptionist,Kano,9,594069.0,1.4,Active
+EMP047,Musa Nwachukwu,Male,53.0,IT,IT Support,Abuja,3,537556.0,,Active
+EMP048,Tunde Eze,Male,25.0,Marketing,Content Creator,Lagos,4,158222.0,4.2,Active
+EMP049,Adaeze Eze,Male,41.0,Operations,Logistics Coordinator,Kano,13,240107.0,3.3,Active
+EMP049,Adaeze Eze,Male,41.0,Operations,Logistics Coordinator,Kano,13,240107.0,3.3,Active
+EMP050,Fatima Ibrahim,Male,,Sales,Sales Manager,Ibadan,5,81402.0,2.6,Terminated
+EMP051,Seun Usman,Male,34.0,IT,IT Support,Ibadan,13,140175.0,3.2,Active
+EMP052,Dayo Adeyemi,Female,,Sales,Sales Representative,Port Harcourt,8,342391.0,3.2,Resigned
+EMP053,Chidi Usman,Male,24.0,IT,IT Support,Port Harcourt,5,326677.0,3.1,Resigned
+EMP054,Olu Eze,Female,28.0,IT,Data Analyst,Port Harcourt,5,252912.0,2.6,Resigned
+EMP055,Kemi Adeyemi,Female,22.0,HR,Recruiter,Ibadan,14,296660.0,1.2,Terminated
+EMP056,BOLA FASHOLA,Male,29.0,Operations,Supply Chain Analyst,Kano,0,590209.0,3.5,Active
+EMP057,Dayo Adeyemi,Male,53.0,Admin,Receptionist,Abuja,9,346795.0,3.8,Resigned
+EMP058,Tunde Nwachukwu,Male,54.0,Operations,Logistics Coordinator,Port Harcourt,8,510204.0,1.0,Active
+EMP059,Kemi Okonkwo,Female,51.0,Marketing,SEO Specialist,Kano,10,535921.0,,Active
+EMP060,Ifeanyi Okeke,Female,53.0,Sales,Account Executive,Abuja,1,146189.0,3.0,Terminated
+EMP061,Zainab Chukwu,Male,26.0,IT,IT Support,Abuja,15,489744.0,4.9,Active
+EMP062,Kemi Okeke,Female,24.0,Operations,Supply Chain Analyst,Kano,2,203087.0,3.5,Active
+EMP063,Dayo Bello,Male,23.0,Admin,Receptionist,Port Harcourt,1,250065.0,4.2,Active
+EMP064,Fatima Adeyemi,Male,37.0,Finance,Auditor,Kano,15,558585.0,,Active
+EMP065,Tunde Fashola,Male,41.0,HR,Recruiter,Ibadan,13,441923.0,2.0,Active
+EMP066,Bola Okafor,Female,39.0,Operations,Supply Chain Analyst,Kano,0,376709.0,4.5,Active
+EMP067,Aisha Okeke,Female,38.0,Finance,Accountant,Ibadan,4,409382.0,1.4,Active
+EMP068,Zainab Bello,Female,45.0,HR,HR Manager,Abuja,8,515406.0,1.7,Resigned
+EMP069,Aisha Chukwu,Male,45.0,IT,IT Support,Kano,2,494545.0,2.6,Active
+EMP070,Ngozi Okeke,Female,23.0,Admin,Office Manager,Kano,10,559857.0,3.4,Active
+EMP071,Bola Fashola,Male,37.0,IT,Network Engineer,Lagos,4,283762.0,2.8,Terminated
+EMP072,Seun Okafor,Female,35.0,Marketing,SEO Specialist,Port Harcourt,14,313148.0,4.8,Active
+EMP073,Yusuf Adeyemi,Female,35.0,Marketing,Content Creator,Lagos,0,106517.0,4.1,Active
+EMP074,Aisha Abubakar,Male,22.0,Operations,Operations Manager,Ibadan,8,530052.0,4.9,Active
+EMP075,Kemi Okafor,Male,25.0,HR,HR Manager,Port Harcourt,4,468873.0,2.7,Active
+EMP076,Amaka Adeleke,Male,41.0,Operations,Supply Chain Analyst,Ibadan,14,417295.0,4.9,Active
+EMP077,Tunde Abubakar,Male,26.0,Marketing,SEO Specialist,Abuja,4,224187.0,3.5,Terminated
+EMP078,Ngozi Usman,Female,35.0,Operations,Supply Chain Analyst,Lagos,13,316744.0,4.6,Resigned
+EMP079,Olu Bello,Female,26.0,Sales,Account Executive,Kano,2,516088.0,1.3,Resigned
+EMP080,Ngozi Eze,Female,25.0,Operations,Logistics Coordinator,Kano,9,394787.0,2.2,Active
+EMP081,NGOZI USMAN,Female,36.0,Admin,Administrative Assistant,Ibadan,13,523104.0,3.2,Terminated
+EMP082,Fatima Nwachukwu,Male,43.0,HR,Training Coordinator, Port Harcourt,11,83201.0,1.7,Active
+EMP083,Ifeanyi Eze,Male,32.0,Sales,Sales Representative, Port Harcourt,11,243387.0,3.9,Terminated
+EMP084,Dayo Okeke,Female,50.0,IT,Data Analyst,Kano,13,223218.0,1.9,Terminated
+EMP085,Amaka Ibrahim,Female,25.0,Sales,Sales Representative,Ibadan,0,187176.0,2.2,Active
+EMP086,Emeka Eze,Male,54.0,Marketing,SEO Specialist,Abuja,11,117788.0,2.6,Active
+EMP087,Bola Adeyemi,Female,42.0,Marketing,Content Creator,Lagos,5,500123.0,4.8,Resigned
+EMP088,Adaeze Adeyemi,Female,43.0,Operations,Logistics Coordinator,Port Harcourt,7,254623.0,4.1,Active
+EMP089,Aisha Adeyemi,Male,34.0,Sales,Sales Manager,Port Harcourt,5,395830.0,1.6,Active
+EMP090,Kemi Bello,Female,52.0,Marketing,Content Creator, Lagos,14,411027.0,2.2,Active
+EMP091,Tunde Okeke,Female,54.0,HR,HR Manager,Ibadan,12,322594.0,3.3,Active
+EMP092,Dayo Adeyemi,Male,54.0,Finance,Financial Analyst,Lagos,5,100521.0,2.0,Resigned
+EMP093,Kemi Okeke,Female,43.0,Marketing,SEO Specialist,Lagos,2,252852.0,1.4,Resigned
+EMP094,Emeka Olawale,Male,47.0,HR,Recruiter,Port Harcourt,4,391972.0,3.8,Active
+EMP095,Zainab Okonkwo,Male,45.0,Admin,Administrative Assistant,Lagos,9,174509.0,4.8,Active
+EMP096,Adaeze Usman,Male,24.0,Admin,Receptionist,Ibadan,10,539482.0,4.1,Active
+EMP097,Amaka Eze,Female,50.0,Finance,Financial Analyst,Abuja,9,474469.0,4.0,Resigned
+EMP098,Dayo Fashola,Female,54.0,Finance,Financial Analyst,Kano,13,586602.0,1.6,Active
+EMP099,Adaeze Chukwu,Male,27.0,Operations,Operations Manager,Port Harcourt,5,223021.0,2.8,Terminated
+EMP099,Adaeze Chukwu,Male,27.0,Operations,Operations Manager,Port Harcourt,5,223021.0,2.8,Terminated
+EMP100,Zainab Okafor,Male,45.0,HR,Recruiter,Ibadan,7,282462.0,5.0,Active
+EMP101,Amaka Nwachukwu,Male,52.0,Finance,Financial Analyst,Abuja,14,,1.0,Active
+EMP102,Bola Ibrahim,Male,25.0,Marketing,Content Creator, Lagos,7,300109.0,3.6,Terminated
+EMP103,Emeka Nwachukwu,Male,44.0,Operations,Logistics Coordinator,Lagos,7,379192.0,2.7,Active
+EMP104,Ifeanyi Chukwu,Male,46.0,Operations,Logistics Coordinator,Lagos,11,212985.0,4.0,Active
+EMP105,Emeka Okafor,Female,43.0,Sales,Sales Representative,Ibadan,5,515360.0,4.1,Resigned
+EMP106,Bola Ibrahim,Male,24.0,Marketing,Marketing Manager,Abuja,10,569355.0,2.2,Resigned
+EMP107,Kemi Nwachukwu,Male,49.0,HR,HR Manager,Port Harcourt,12,469707.0,2.8,Resigned
+EMP108,Zainab Adeyemi,Male,33.0,HR,Recruiter,Ibadan,9,248407.0,1.4,Active
+EMP109,Amaka Adeleke,Female,49.0,HR,Recruiter,Ibadan,8,415266.0,4.9,Active
+EMP110,Dayo Okafor,Male,37.0,IT,Network Engineer,Lagos,11,,2.5,Terminated
+EMP111,Adaeze Abubakar,Male,39.0,IT,Data Analyst,Port Harcourt,7,583589.0,1.5,Active
+EMP112,Bola Adeleke,Male,29.0,Marketing,Content Creator,Abuja,4,527126.0,1.3,Active
+EMP113,Tunde Okonkwo,Female,41.0,HR,Training Coordinator,Port Harcourt,5,453192.0,3.8,Active
+EMP114,Chidi Abubakar,Female,45.0,Admin,Receptionist,Ibadan,14,501350.0,4.9,Active
+EMP115,Zainab Chukwu,Female,30.0,Operations,Supply Chain Analyst,Lagos,10,416770.0,1.3,Resigned
+EMP116,Zainab Okonkwo,Male,55.0,Finance,Accountant,Lagos,4,239448.0,1.7,Active
+EMP117,Yusuf Okeke,Female,30.0,IT,IT Support,Port Harcourt,9,402137.0,3.1,Terminated
+EMP118,Amaka Chukwu,Female,24.0,Operations,Operations Manager,Lagos,8,421379.0,1.8,Terminated
+EMP119,Aisha Usman,Female,41.0,HR,Training Coordinator,Kano,14,118258.0,3.8,Active
+EMP120,Olu Eze,Female,54.0,Sales,Sales Manager,Port Harcourt,3,247308.0,2.0,Active
+EMP121,Aisha Chukwu,Female,42.0,Operations,Operations Manager,Port Harcourt,6,480095.0,1.6,Terminated
+EMP122,Yusuf Suleiman,Male,,Marketing,Content Creator,Lagos,9,339467.0,3.4,Resigned
+EMP123,Olu Okafor,Female,34.0,HR,Recruiter,Lagos,11,370048.0,2.2,Resigned
+EMP124,Ngozi Eze,Male,,IT,Data Analyst,Port Harcourt,4,184363.0,3.4,Resigned
+EMP125,Adaeze Bello,Male,42.0,Marketing,Content Creator,Ibadan,5,286021.0,5.0,Active
+EMP126,Olu Abubakar,Male,48.0,Marketing,SEO Specialist,Lagos,9,497728.0,4.6,Active
+EMP127,Chisom Bello,Male,46.0,Finance,Auditor,Ibadan,4,510787.0,3.7,Active
+EMP128,Zainab Okonkwo,Male,25.0,Marketing,SEO Specialist,Kano,4,351939.0,1.8,Active
+EMP129,Musa Abubakar,Female,52.0,Operations,Supply Chain Analyst,Port Harcourt,6,581920.0,2.0,Terminated
+EMP130,Kemi Fashola,Female,39.0,Sales,Sales Representative,Ibadan,9,143897.0,3.3,Terminated
+EMP131,Bola Adeleke,Male,50.0,HR,HR Manager,Port Harcourt,8,471820.0,2.9,Active
+EMP132,Aisha Okafor,Male,36.0,Sales,Account Executive,Ibadan,7,107520.0,,Active
+EMP133,Chisom Fashola,Female,40.0,Finance,Auditor, Abuja,10,229639.0,3.6,Active
+EMP134,Fatima Olawale,Female,,Finance,Accountant,Kano,5,571052.0,4.0,Active
+EMP135,Musa Okonkwo,Female,54.0,HR,Recruiter, Abuja,14,223045.0,1.8,Active
+EMP136,Yusuf Bello,Female,49.0,HR,Training Coordinator,Kano,10,125475.0,2.6,Active
+EMP137,Seun Abubakar,Female,22.0,Finance,Financial Analyst,Ibadan,8,422718.0,2.4,Active
+EMP138,Ngozi Okeke,Female,36.0,Sales,Sales Representative,Port Harcourt,7,581932.0,1.5,Active
+EMP139,Aisha Okeke,Male,55.0,Admin,Receptionist,Lagos,14,356914.0,3.8,Active
+EMP140,Fatima Abubakar,Male,29.0,Operations,Supply Chain Analyst,Kano,6,455871.0,3.3,Active
+EMP141,Musa Fashola,Male,,Operations,Supply Chain Analyst,Port Harcourt,12,213408.0,4.3,Active
+EMP142,Amaka Nwachukwu,Female,30.0,IT,Data Analyst,Abuja,13,276325.0,5.0,Resigned
+EMP143,Olu Adeyemi,Male,47.0,Admin,Office Manager,Ibadan,4,461607.0,4.9,Active
+EMP144,Aisha Fashola,Male,39.0,Marketing,Content Creator,Abuja,6,,4.5,Active
+EMP145,Tunde Adeyemi,Male,50.0,Finance,Auditor,Lagos,1,208311.0,4.0,Resigned
+EMP146,Kemi Suleiman,Male,37.0,HR,Training Coordinator,Port Harcourt,9,539411.0,1.6,Terminated
+EMP147,Musa Fashola,Female,46.0,Finance,Accountant,Port Harcourt,10,445066.0,2.7,Active
+EMP148,Dayo Olawale,Male,48.0,Admin,Office Manager,Ibadan,13,372178.0,3.1,Resigned
+EMP149,Amaka Nwachukwu,Male,24.0,IT,Data Analyst,Ibadan,2,178651.0,4.2,Terminated
+EMP149,Amaka Nwachukwu,Male,24.0,IT,Data Analyst,Ibadan,2,178651.0,4.2,Terminated
+EMP150,Yusuf Adeleke,Male,37.0,IT,Network Engineer,Kano,6,287949.0,4.7,Terminated
+EMP151,Dayo Adeyemi,Female,42.0,HR,Training Coordinator,Kano,6,274356.0,2.3,Active
+EMP152,Bola Bello,Female,36.0,Operations,Operations Manager,Port Harcourt,12,378733.0,4.3,Resigned
+EMP153,Dayo Bello,Female,32.0,Sales,Account Executive, Port Harcourt,4,457651.0,,Active
+EMP154,Amaka Usman,Male,30.0,Admin,Office Manager,Kano,7,115634.0,3.8,Active
+EMP155,Chidi Okafor,Female,48.0,Marketing,SEO Specialist,Ibadan,0,88769.0,3.1,Active
+EMP156,Ngozi Okonkwo,Male,34.0,Finance,Accountant,Abuja,8,507407.0,2.4,Resigned
+EMP157,Amaka Adeyemi,Male,46.0,HR,Recruiter,Kano,15,109420.0,3.5,Active
+EMP158,AISHA IBRAHIM,Male,52.0,IT,IT Support,Ibadan,8,104411.0,4.7,Active
+EMP159,Ifeanyi Olawale,Male,32.0,Finance,Accountant,Port Harcourt,7,377111.0,4.3,Resigned
+EMP160,Adaeze Adeleke,Male,28.0,Sales,Sales Representative,Lagos,13,201710.0,4.4,Active
+EMP161,Dayo Fashola,Female,46.0,Sales,Sales Manager,Port Harcourt,13,177380.0,3.7,Resigned
+EMP162,Emeka Adeleke,Female,45.0,Finance,Financial Analyst,Port Harcourt,3,127983.0,1.0,Active
+EMP163,Ngozi Okafor,Female,27.0,Operations,Operations Manager,Port Harcourt,10,532837.0,2.5,Active
+EMP164,Ifeanyi Bello,Male,41.0,Finance,Accountant,Port Harcourt,8,338538.0,1.6,Active
+EMP165,Yusuf Fashola,Female,41.0,Finance,Accountant,Abuja,0,577456.0,2.6,Terminated
+EMP166,Bola Abubakar,Male,52.0,Sales,Account Executive,Abuja,10,173133.0,4.9,Active
+EMP167,Ifeanyi Abubakar,Female,34.0,Marketing,Marketing Manager,Ibadan,5,437413.0,4.1,Active
+EMP168,Zainab Okeke,Male,41.0,Sales,Sales Representative,Abuja,7,212477.0,3.6,Resigned
+EMP169,Musa Okafor,Female,27.0,Operations,Logistics Coordinator,Ibadan,3,483153.0,2.0,Active
+EMP170,Zainab Adeyemi,Female,38.0,Admin,Office Manager,Lagos,7,347741.0,4.0,Terminated
+EMP171,Olu Okafor,Male,40.0,Operations,Logistics Coordinator,Lagos,13,562632.0,4.8,Active
+EMP172,Olu Fashola,Female,50.0,Operations,Operations Manager,Kano,10,,2.2,Active
+EMP173,Adaeze Bello,Male,43.0,Sales,Account Executive,Abuja,13,582510.0,2.8,Resigned
+EMP174,Zainab Eze,Female,35.0,Finance,Accountant,Abuja,8,474435.0,3.8,Active
+EMP175,Chisom Okonkwo,Female,46.0,IT,IT Support,Port Harcourt,12,387759.0,1.5,Active
+EMP176,Emeka Abubakar,Male,41.0,Operations,Operations Manager,Abuja,3,175968.0,2.5,Active
+EMP177,MUSA BELLO,Male,30.0,Sales,Sales Representative,Port Harcourt,5,,4.4,Terminated
+EMP178,ZAINAB OKEKE,Female,50.0,Operations,Logistics Coordinator,Kano,15,167688.0,1.3,Active
+EMP179,Chisom Okonkwo,Female,29.0,Admin,Receptionist,Lagos,8,486382.0,3.2,Active
+EMP180,Aisha Nwachukwu,Male,38.0,Marketing,Marketing Manager,Kano,11,532040.0,4.3,Resigned
+EMP181,Zainab Bello,Female,35.0,Sales,Account Executive,Abuja,6,502282.0,1.2,Active
+EMP182,Adaeze Olawale,Female,30.0,Operations,Supply Chain Analyst,Lagos,13,561699.0,1.2,Active
+EMP183,Ifeanyi Fashola,Male,39.0,Admin,Office Manager,Ibadan,13,276698.0,2.8,Active
+EMP184,Chidi Chukwu,Female,51.0,Marketing,SEO Specialist,Lagos,11,525700.0,1.3,Terminated
+EMP185,Musa Suleiman,Female,53.0,HR,HR Manager,Ibadan,10,,,Active
+EMP186,Dayo Okafor,Female,30.0,Finance,Financial Analyst,Abuja,9,163349.0,4.5,Active
+EMP187,Bola Adeleke,Female,49.0,IT,IT Support, Abuja,2,448940.0,1.4,Active
+EMP188,Ngozi Chukwu,Female,52.0,Sales,Sales Representative,Abuja,2,200034.0,2.5,Active
+EMP189,Emeka Adeyemi,Male,22.0,Admin,Receptionist,Ibadan,5,310738.0,2.4,Active
+EMP190,Emeka Usman,Male,46.0,IT,Network Engineer,Ibadan,11,585019.0,2.7,Active
+EMP191,Bola Ibrahim,Male,54.0,HR,Training Coordinator,Ibadan,6,472085.0,2.6,Active
+EMP192,Adaeze Olawale,Male,42.0,Sales,Sales Manager,Port Harcourt,4,282814.0,4.4,Terminated
+EMP193,Tunde Okafor,Male,24.0,IT,Data Analyst,Abuja,1,577381.0,4.2,Terminated
+EMP194,Seun Adeyemi,Male,54.0,Sales,Sales Representative,Lagos,6,590820.0,4.2,Terminated
+EMP195,Aisha Okafor,Female,49.0,HR,HR Manager,Lagos,3,317697.0,3.4,Active
+EMP196,Fatima Fashola,Male,55.0,Sales,Sales Representative,Ibadan,8,167536.0,2.5,Active
+EMP197,Seun Adeleke,Male,53.0,Operations,Supply Chain Analyst,Lagos,14,347796.0,2.4,Resigned
+EMP198,Aisha Adeleke,Male,24.0,Sales,Account Executive,Lagos,0,208215.0,1.2,Active
+EMP199,Aisha Abubakar,Female,42.0,Sales,Sales Manager,Kano,8,513060.0,1.3,Active
+EMP199,Aisha Abubakar,Female,42.0,Sales,Sales Manager,Kano,8,513060.0,1.3,Active
+EMP200,Tunde Olawale,Female,41.0,IT,Data Analyst,Port Harcourt,10,125290.0,3.2,Active
